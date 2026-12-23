@@ -28,7 +28,7 @@ h1{font-size:17px;font-weight:800;padding:12px 16px 6px;letter-spacing:.2px}
 .tab{flex:0 0 auto;min-height:44px;padding:8px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--muted);font-size:15px;font-weight:700;white-space:nowrap;cursor:pointer;touch-action:manipulation}
 .tab.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 
-main,#histSec,footer{max-width:780px;margin:0 auto}
+main,#kosztorysSec,footer{max-width:780px;margin:0 auto}
 main{padding:14px 12px 4px}
 
 /* ================= PANELE KATEGORII ================= */
@@ -104,20 +104,60 @@ input:focus,select:focus{outline:2px solid var(--accent);border-color:var(--acce
 .rt.buy .b{color:var(--accent)}
 .note{font-size:13px;color:var(--muted);margin-top:10px}
 
-/* ================= HISTORIA ================= */
-#histSec{padding:6px 12px 10px}
-#histSec h2{font-size:19px;font-weight:800;margin:6px 2px 12px}
-#histActions{display:flex;gap:10px;margin-bottom:12px}
-#histActions .btn{flex:1;font-size:15px;min-height:50px;padding:10px 8px}
-#histList{list-style:none}
-#histList li{display:flex;gap:10px;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px}
-#histList li.empty{color:var(--muted);font-size:14px}
-.htxt{flex:1;min-width:0}
-.hhead{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
-.hhead b{font-size:15px}
-.hdate{font-size:12px;color:var(--muted)}
-.htxt p{font-size:13px;color:var(--muted);overflow-wrap:break-word}
-.del{flex:0 0 auto;width:44px;min-height:44px;border-radius:10px;border:1px solid #57332f;background:#2a1c1a;color:var(--danger);font-size:16px;font-weight:800;cursor:pointer;touch-action:manipulation}
+/* ================= KOSZTORYS ================= */
+#kosztorysSec{padding:6px 12px 10px}
+#kosztorysSec h2{font-size:19px;font-weight:800;margin:6px 2px 12px}
+.proj-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.proj-inp{flex:1;min-width:150px;min-height:46px;font-size:16px;font-weight:700;background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.proj-sel{flex:1;min-width:150px;min-height:46px;font-size:15px;font-weight:700;background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 12px;appearance:none;-webkit-appearance:none}
+.btn-sm{min-height:46px;padding:8px 14px;font-size:14px;font-weight:800;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--text);cursor:pointer;touch-action:manipulation}
+.btn-sm:active{transform:scale(.98)}
+.btn-sm.danger{color:var(--danger);border-color:#57332f;background:#2a1c1a}
+.koszt-zmiany{font-size:13px;color:var(--accent);background:var(--bg2);border:1px dashed #5c4a1d;border-radius:8px;padding:8px 12px;margin-bottom:10px}
+.koszt-list{list-style:none}
+.koszt-list li.empty{color:var(--muted);font-size:14px;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px}
+.koszt-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;display:flex;flex-direction:column;gap:8px}
+.ki-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ki-label{font-size:15px;font-weight:800;overflow-wrap:break-word;min-width:0}
+.ki-del{flex:0 0 auto;width:44px;min-height:44px;border-radius:10px;border:1px solid #57332f;background:#2a1c1a;color:var(--danger);font-size:16px;cursor:pointer;touch-action:manipulation}
+.ki-mid{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.qty-box{display:flex;align-items:center;gap:4px}
+.qty-btn{width:44px;min-height:44px;font-size:20px;font-weight:800;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--accent);cursor:pointer;touch-action:manipulation}
+.qty-inp{width:60px;min-height:44px;text-align:center;font-size:17px;font-weight:800;background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:6px}
+.ki-unit{flex:1;min-width:110px;font-size:13px;color:var(--muted);font-weight:700}
+.price-box{display:flex;align-items:center;gap:6px;min-width:170px}
+.ki-plabel{font-size:13px;color:var(--muted);font-weight:700}
+.price-inp{width:92px;min-height:44px;font-size:17px;font-weight:800;background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.ki-zl{font-size:14px;color:var(--muted);font-weight:800}
+.ki-val{font-size:16px;font-weight:800;color:var(--accent);text-align:right}
+.ki-val.none{color:var(--muted)}
+.ki-vlabel{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.4px;margin-right:6px}
+.koszt-suma{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:4px}
+.suma-label{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--muted)}
+.suma-val{font-size:26px;font-weight:800;color:var(--accent);margin-top:2px}
+.suma-note{font-size:12px;color:var(--muted);margin-top:2px}
+
+/* wydruk / zapis do PDF: tylko kosztorys, z nazwą projektu i datą */
+.print-head{display:none}
+@media print{
+  header, main, footer, #status, .proj-bar, #kosztZmiany{display:none!important}
+  .qty-btn, .ki-del{display:none!important}
+  body{background:#fff;color:#000}
+  #kosztorysSec{max-width:none;padding:0;color:#000}
+  .print-head{display:block;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px}
+  .ph-title{font-size:18px;font-weight:800;color:#000}
+  .ph-date{font-size:12px;color:#333;margin-top:2px}
+  .koszt-item{background:#fff;border-color:#bbb;break-inside:avoid}
+  .ki-label{color:#000}
+  .ki-unit, .ki-plabel, .ki-zl, .ki-vlabel{color:#444}
+  .qty-inp, .price-inp{background:#fff;color:#000;border-color:#999}
+  .ki-val{color:#000}
+  .ki-val.none{color:#666}
+  .koszt-suma{background:#fff;border-color:#000}
+  .suma-val{color:#000}
+  .suma-label, .suma-note{color:#444}
+  .koszt-list li.empty{color:#444;background:#fff;border-color:#bbb}
+}
 
 /* ================= STOPKA I STATUS ================= */
 footer{padding:10px 16px 30px;color:var(--muted);font-size:13px;text-align:center}
@@ -133,13 +173,35 @@ footer{padding:10px 16px 30px;color:var(--muted);font-size:13px;text-align:cente
 <main id="panels">
   <noscript><p style="color:#ff7b72">Ta aplikacja wymaga włączonego JavaScriptu.</p></noscript>
 </main>
-<section id="histSec">
-  <h2>📋 Historia obliczeń</h2>
-  <div id="histActions">
-    <button type="button" id="btnCopy" class="btn">📑 Kopiuj listę zakupów</button>
-    <button type="button" id="btnClear" class="btn danger">🗑 Wyczyść</button>
+<section id="kosztorysSec">
+  <h2>🧾 Kosztorys</h2>
+  <div class="print-head">
+    <div class="ph-title"></div>
+    <div class="ph-date"></div>
   </div>
-  <ul id="histList"></ul>
+  <div class="proj-bar">
+    <input id="projName" class="proj-inp" type="text" placeholder="Nazwa projektu (np. Łazienka)" maxlength="60" autocomplete="off">
+    <button type="button" id="btnProjSave" class="btn btn-sm">💾 Zapisz</button>
+  </div>
+  <div class="proj-bar">
+    <select id="projSelect" class="proj-sel" aria-label="Zapisane projekty"></select>
+    <button type="button" id="btnProjLoad" class="btn btn-sm">📂 Wczytaj</button>
+    <button type="button" id="btnProjDup" class="btn btn-sm">⧉ Kopia</button>
+    <button type="button" id="btnProjDel" class="btn btn-sm danger">🗑 Usuń</button>
+  </div>
+  <div id="kosztZmiany" class="koszt-zmiany" hidden></div>
+  <ul id="kosztList" class="koszt-list"></ul>
+  <div class="koszt-suma">
+    <div class="suma-label">Suma kosztorysu</div>
+    <div class="suma-val" id="sumaVal">0,00 zł</div>
+    <div class="suma-note" id="sumaNote"></div>
+  </div>
+  <div class="proj-bar koszt-actions">
+    <button type="button" id="btnCopy" class="btn btn-sm">📋 Kopiuj listę</button>
+    <button type="button" id="btnShare" class="btn btn-sm">📤 Udostępnij</button>
+    <button type="button" id="btnPrint" class="btn btn-sm">🖨 Drukuj / PDF</button>
+    <button type="button" id="btnClear" class="btn btn-sm danger">🗑 Wyczyść</button>
+  </div>
 </section>
 <footer>Wyniki orientacyjne — zawsze sprawdź zużycie na opakowaniu producenta.</footer>
 <div id="status" role="status" aria-live="polite"></div>
@@ -167,7 +229,7 @@ function num(s){
 // Zabezpieczenie: dzielnik <= 0 albo dzielna <= 0 → 0 (brak NaN i ujemnych worków).
 function up(a, b){
   if (!(a > 0) || !(b > 0)) return 0;
-  return ceilS(a / b);
+  return Math.ceil(a / b);
 }
 
 // Zaokrąglenie W GÓRĘ odporne na szum liczb zmiennoprzecinkowych (kategorie 9–11).
@@ -861,9 +923,9 @@ function buildApp(){
     panel.appendChild(resCard);
     // zapis wyniku do historii
     const row = el('div', 'btn-row');
-    const save = el('button', 'btn primary', '💾 Zapisz wynik');
+    const save = el('button', 'btn primary', '➕ Dodaj do kosztorysu');
     save.type = 'button';
-    save.addEventListener('click', function(){ saveResult(cat); });
+    save.addEventListener('click', function(){ addResultToKoszt(cat); });
     row.appendChild(save);
     panel.appendChild(row);
     main.appendChild(panel);
@@ -924,82 +986,401 @@ function activate(i){
 }
 
 /* ================================================================
-   HISTORIA OBLICZEŃ — localStorage
+   KOSZTORYS — czyste funkcje (bez DOM; testowane w Node jako KB.KOSZ)
    ================================================================ */
-const HKEY = 'kalkulatorBudowlanca_historia';
+const KOSZ = (function(){
+  const KKEY = 'kb_kosztorys_current';              // bieżący kosztorys (autozapis)
+  const PKEY = 'kb_kosztorys_projekty';             // zapisane projekty
+  const MKEY = 'kb_kosztorys_migrated';             // znacznik jednokrotnej migracji starej historii
+  const HKEY_OLD = 'kalkulatorBudowlanca_historia'; // stara historia (źródło migracji)
 
-function loadHist(){
+  function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
+
+  // Cena z pola tekstowego: puste / 0 / niepoprawne → null („pozycja bez ceny”).
+  // Do sumy wliczamy tylko ceny > 0; przecinek jako separator dziesiętny (parsuje num()).
+  function parsePrice(s){
+    if (s === null || s === undefined) return null;
+    const str = String(s).trim();
+    if (!str) return null;
+    const v = num(str);
+    return v > 0 ? v : null;
+  }
+
+  // Format kwoty po polsku: 1 234,56 zł (twarda spacja tysięcy, przecinek dziesiętny).
+  // W przeciwieństwie do f() (dla ilości) zer dziesiętnych NIE ucinamy — kwota zawsze
+  // ma dwa miejsca: 2,50 zł, nie „2,5 zł”.
+  function fMoney(n){
+    if (typeof n !== 'number' || !isFinite(n)) return '—';
+    const s = n.toFixed(2).split('.');
+    s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, '\u00A0');
+    return s.join(',') + ' zł';
+  }
+
+  // Wartość pozycji = liczba opakowań × cena za opakowanie; null gdy pozycja bez ceny
+  function itemValue(it){
+    const p = parsePrice(it && it.price);
+    return p === null ? null : it.qty * p;
+  }
+
+  // Suma kosztorysu: total = tylko pozycje z ceną; noPrice = liczba pozycji bez ceny
+  function sumItems(items){
+    let total = 0, noPrice = 0;
+    (items || []).forEach(function(it){
+      const v = itemValue(it);
+      if (v === null) noPrice++; else total += v;
+    });
+    return { total: total, noPrice: noPrice };
+  }
+
+  // Pozycja z wiersza wyniku kalkulatora. row.b ma postać „2 puszki po 5 l”
+  // → qty = 2, unit = „puszki po 5 l”. Wiersze informacyjne (bez „do kupienia”) → null.
+  function itemFromRow(catName, row){
+    if (!row || !row.b) return null;
+    const m = String(row.b).match(/^(\d+)\s+(.+)$/);
+    if (!m) return null;
+    const qty = parseInt(m[1], 10);
+    if (!(qty > 0)) return null;
+    return { id: uid(), label: (catName || 'Kalkulator') + ' — ' + row.t, qty: qty, unit: m[2], price: '' };
+  }
+
+  // Dodanie pozycji z łączeniem duplikatów: ta sama nazwa (label) → sumowanie ilości.
+  // Zwraca { items, added, merged } — merged = [{label, added}] do podsumowania zmian.
+  function addItems(items, newItems){
+    const out = (items || []).map(function(it){ return Object.assign({}, it); });
+    const merged = [];
+    let added = 0;
+    (newItems || []).forEach(function(ni){
+      const ex = out.find(function(it){ return it.label === ni.label; });
+      if (ex){
+        ex.qty = ex.qty + ni.qty;
+        if (!ex.unit && ni.unit) ex.unit = ni.unit;
+        merged.push({ label: ni.label, added: ni.qty });
+      } else {
+        out.push(Object.assign({}, ni));
+        added++;
+      }
+    });
+    return { items: out, added: added, merged: merged };
+  }
+
+  // Migracja starej historii {d, c, t}: wiersz „Tytuł: dokładnie X → N opak. po Y”
+  // staje się pozycją „Kategoria — Tytuł” z ilością N, bez ceny. Wiersze informacyjne
+  // (bez „→”) i wiersze bez rozpoznanej liczby opakowań są pomijane.
+  function migrateOldHistory(arr){
+    const out = [];
+    (arr || []).forEach(function(e){
+      String(e && e.t || '').split(' · ').forEach(function(part){
+        const seg = part.split(' → ');
+        if (seg.length < 2) return;
+        const m = seg[1].trim().match(/^(\d+)\s+(.+)$/);
+        if (!m) return;
+        const qty = parseInt(m[1], 10);
+        if (!(qty > 0)) return;
+        out.push({ id: uid(), label: (e.c || 'Kalkulator') + ' — ' + String(seg[0]).split(':')[0].trim(), qty: qty, unit: m[2], price: '' });
+      });
+    });
+    return out;
+  }
+
+  // Tekst listy zakupów do schowka / udostępnienia
+  function exportText(name, items, dateStr){
+    const s = sumItems(items);
+    let t = 'LISTA ZAKUPÓW — ' + (name || 'bez nazwy') + '\n';
+    if (dateStr) t += dateStr + '\n';
+    t += '\n';
+    (items || []).forEach(function(it){
+      const v = itemValue(it);
+      t += '• ' + it.label + ': ' + it.qty + ' ' + (it.unit || '') +
+           (v === null ? ' (bez ceny)' : ' × ' + fMoney(parsePrice(it.price)) + ' = ' + fMoney(v)) + '\n';
+    });
+    t += '\nSUMA: ' + fMoney(s.total);
+    if (s.noPrice) t += ' (bez ' + s.noPrice + ' pozycji bez ceny)';
+    t += '\nWyniki orientacyjne — sprawdź zużycie na opakowaniu producenta.';
+    return t;
+  }
+
+  return { KKEY: KKEY, PKEY: PKEY, MKEY: MKEY, HKEY_OLD: HKEY_OLD,
+           uid: uid, parsePrice: parsePrice, fMoney: fMoney, itemValue: itemValue,
+           sumItems: sumItems, itemFromRow: itemFromRow, addItems: addItems,
+           migrateOldHistory: migrateOldHistory, exportText: exportText };
+})();
+
+/* ================================================================
+   KOSZTORYS — stan, projekty i interfejs (autozapis w localStorage)
+   ================================================================ */
+let kosztItems = [];
+
+function kosztName(){ return document.getElementById('projName').value.trim(); }
+
+function saveKoszt(){
   try {
-    const arr = JSON.parse(localStorage.getItem(HKEY) || '[]');
-    return Array.isArray(arr) ? arr : [];
-  } catch(e){ return []; }
+    localStorage.setItem(KOSZ.KKEY, JSON.stringify({ name: kosztName(), items: kosztItems, updatedAt: Date.now() }));
+  } catch(e){}
 }
-function saveHist(arr){
-  try { localStorage.setItem(HKEY, JSON.stringify(arr)); } catch(e){}
+
+function loadProjects(){
+  try {
+    const p = JSON.parse(localStorage.getItem(KOSZ.PKEY) || '{}');
+    return (p && typeof p === 'object' && !Array.isArray(p)) ? p : {};
+  } catch(e){ return {}; }
 }
+function saveProjects(p){
+  try { localStorage.setItem(KOSZ.PKEY, JSON.stringify(p)); } catch(e){}
+}
+function refreshProjSelect(){
+  const sel = document.getElementById('projSelect');
+  const names = Object.keys(loadProjects()).sort(function(a, b){ return a.localeCompare(b, 'pl'); });
+  sel.innerHTML = '';
+  const empty = el('option', null, '— zapisane projekty —');
+  empty.value = '';
+  sel.appendChild(empty);
+  names.forEach(function(n){
+    const o = el('option', null, n);
+    o.value = n;
+    sel.appendChild(o);
+  });
+}
+
+// Jednorazowa migracja starej historii → pozycje bez cen; potem odczyt autozapisu.
+function loadKoszt(){
+  try {
+    if (!localStorage.getItem(KOSZ.MKEY)){
+      const old = JSON.parse(localStorage.getItem(KOSZ.HKEY_OLD) || '[]');
+      if (Array.isArray(old) && old.length){
+        const migrated = KOSZ.migrateOldHistory(old);
+        if (migrated.length) kosztItems = migrated;
+      }
+      localStorage.setItem(KOSZ.MKEY, '1');
+      if (kosztItems.length) saveKoszt();
+    }
+  } catch(e){}
+  try {
+    const cur = JSON.parse(localStorage.getItem(KOSZ.KKEY) || 'null');
+    if (cur && Array.isArray(cur.items)){
+      kosztItems = cur.items;
+      if (cur.name) document.getElementById('projName').value = cur.name;
+    }
+  } catch(e){}
+}
+
+function updateItemValueEl(id){
+  const it = kosztItems.find(function(x){ return x.id === id; });
+  const box = document.querySelector('[data-val="' + id + '"]');
+  if (!it || !box) return;
+  const v = KOSZ.itemValue(it);
+  const numEl = box.querySelector('.ki-vnum');
+  if (v === null){ numEl.textContent = '—'; box.classList.add('none'); }
+  else { numEl.textContent = KOSZ.fMoney(v); box.classList.remove('none'); }
+}
+
+function updateSum(){
+  const s = KOSZ.sumItems(kosztItems);
+  document.getElementById('sumaVal').textContent = KOSZ.fMoney(s.total);
+  document.getElementById('sumaNote').textContent = s.noPrice ? '(bez ' + s.noPrice + ' pozycji bez ceny)' : '';
+}
+
+function renderKoszt(){
+  const list = document.getElementById('kosztList');
+  list.innerHTML = '';
+  if (!kosztItems.length){
+    list.appendChild(el('li', 'empty', 'Kosztorys jest pusty — wypełnij kalkulator i kliknij „➕ Dodaj do kosztorysu”.'));
+  } else {
+    kosztItems.forEach(function(it){
+      const li = el('li', 'koszt-item');
+      li.dataset.id = it.id;
+      // nazwa pozycji + usuwanie
+      const top = el('div', 'ki-top');
+      top.appendChild(el('div', 'ki-label', it.label));
+      const del = el('button', 'ki-del', '🗑');
+      del.type = 'button';
+      del.setAttribute('aria-label', 'Usuń pozycję');
+      del.dataset.del = it.id;
+      top.appendChild(del);
+      li.appendChild(top);
+      // ilość (−/pole/+), jednostka opakowania, cena za opakowanie
+      const mid = el('div', 'ki-mid');
+      const qtyBox = el('div', 'qty-box');
+      const minus = el('button', 'qty-btn', '−');
+      minus.type = 'button';
+      minus.dataset.qty = it.id;
+      minus.dataset.d = '-1';
+      minus.setAttribute('aria-label', 'Mniej');
+      const qInp = el('input', 'qty-inp');
+      qInp.type = 'text';
+      qInp.setAttribute('inputmode', 'decimal');
+      qInp.value = f(it.qty, 2);
+      qInp.dataset.qtyInp = it.id;
+      qInp.setAttribute('aria-label', 'Liczba opakowań');
+      const plus = el('button', 'qty-btn', '+');
+      plus.type = 'button';
+      plus.dataset.qty = it.id;
+      plus.dataset.d = '1';
+      plus.setAttribute('aria-label', 'Więcej');
+      qtyBox.appendChild(minus); qtyBox.appendChild(qInp); qtyBox.appendChild(plus);
+      mid.appendChild(qtyBox);
+      mid.appendChild(el('span', 'ki-unit', it.unit || ''));
+      const priceBox = el('div', 'price-box');
+      priceBox.appendChild(el('span', 'ki-plabel', 'cena/szt.'));
+      const pInp = el('input', 'price-inp');
+      pInp.type = 'text';
+      pInp.setAttribute('inputmode', 'decimal');
+      pInp.placeholder = 'np. 24,99';
+      pInp.value = it.price || '';
+      pInp.dataset.priceInp = it.id;
+      pInp.setAttribute('aria-label', 'Cena za opakowanie w złotych');
+      priceBox.appendChild(pInp);
+      priceBox.appendChild(el('span', 'ki-zl', 'zł'));
+      mid.appendChild(priceBox);
+      li.appendChild(mid);
+      // wartość pozycji (ilość × cena) albo „—”
+      const val = el('div', 'ki-val');
+      val.dataset.val = it.id;
+      val.appendChild(el('span', 'ki-vlabel', 'wartość'));
+      val.appendChild(el('span', 'ki-vnum', '—'));
+      li.appendChild(val);
+      list.appendChild(li);
+      updateItemValueEl(it.id);
+    });
+  }
+  updateSum();
+}
+
+// wpisywanie ilości/ceny — przeliczenie na żywo bez przebudowy listy
+function onKosztInput(e){
+  const t = e.target;
+  if (t.dataset && t.dataset.qtyInp){
+    const it = kosztItems.find(function(x){ return x.id === t.dataset.qtyInp; });
+    if (it){ it.qty = Math.max(0, num(t.value)); updateItemValueEl(it.id); updateSum(); saveKoszt(); }
+  } else if (t.dataset && t.dataset.priceInp){
+    const it = kosztItems.find(function(x){ return x.id === t.dataset.priceInp; });
+    if (it){ it.price = t.value; updateItemValueEl(it.id); updateSum(); saveKoszt(); }
+  }
+}
+// normalizacja pola ilości po opuszczeniu (np. „2,5” zostaje, „abc” → „0”)
+function onKosztChange(e){
+  const t = e.target;
+  if (t.dataset && t.dataset.qtyInp){
+    const it = kosztItems.find(function(x){ return x.id === t.dataset.qtyInp; });
+    if (it) t.value = f(it.qty, 2);
+  }
+}
+function onKosztClick(e){
+  const t = e.target.closest('button');
+  if (!t) return;
+  if (t.dataset.del){
+    const id = t.dataset.del;
+    kosztItems = kosztItems.filter(function(x){ return x.id !== id; });
+    renderKoszt();
+    saveKoszt();
+    status('Usunięto pozycję.');
+  } else if (t.dataset.qty){
+    const it = kosztItems.find(function(x){ return x.id === t.dataset.qty; });
+    if (!it) return;
+    const d = parseInt(t.dataset.d, 10) || 1;
+    it.qty = Math.max(0, it.qty + d);
+    const inp = document.querySelector('[data-qty-inp="' + it.id + '"]');
+    if (inp) inp.value = f(it.qty, 2);
+    updateItemValueEl(it.id);
+    updateSum();
+    saveKoszt();
+  }
+}
+
+// --- projekty: zapis / wczytanie / duplikowanie / usuwanie ---
+function projectSave(){
+  const name = kosztName();
+  if (!name){ status('Podaj nazwę projektu w polu nazwy.'); return; }
+  const p = loadProjects();
+  p[name] = { items: kosztItems.map(function(x){ return Object.assign({}, x); }), updatedAt: Date.now() };
+  saveProjects(p);
+  refreshProjSelect();
+  document.getElementById('projSelect').value = name;
+  status('Zapisano projekt „' + name + '” ✓');
+}
+function projectLoad(){
+  const name = document.getElementById('projSelect').value;
+  if (!name){ status('Wybierz projekt z listy.'); return; }
+  const p = loadProjects();
+  if (!p[name]){ status('Ten projekt już nie istnieje.'); return; }
+  kosztItems = p[name].items.map(function(x){ return Object.assign({}, x); });
+  document.getElementById('projName').value = name;
+  hideZmiany();
+  renderKoszt();
+  saveKoszt();
+  status('Wczytano projekt „' + name + '” ✓');
+}
+function projectDuplicate(){
+  const base = kosztName() || 'Bez nazwy';
+  const p = loadProjects();
+  let name = base + ' (kopia)';
+  let i = 2;
+  while (p[name]){ name = base + ' (kopia ' + i + ')'; i++; }
+  p[name] = { items: kosztItems.map(function(x){ return Object.assign({}, x); }), updatedAt: Date.now() };
+  saveProjects(p);
+  document.getElementById('projName').value = name;
+  refreshProjSelect();
+  document.getElementById('projSelect').value = name;
+  saveKoszt();
+  status('Utworzono kopię „' + name + '” ✓');
+}
+function projectDelete(){
+  const name = document.getElementById('projSelect').value;
+  if (!name){ status('Wybierz projekt z listy, aby go usunąć.'); return; }
+  if (!confirm('Usunąć projekt „' + name + '”?')) return;
+  const p = loadProjects();
+  delete p[name];
+  saveProjects(p);
+  refreshProjSelect();
+  status('Usunięto projekt „' + name + '”.');
+}
+function kosztClear(){
+  if (!kosztItems.length){ status('Kosztorys jest już pusty.'); return; }
+  if (!confirm('Wyczyścić cały kosztorys (wszystkie pozycje)?')) return;
+  kosztItems = [];
+  hideZmiany();
+  renderKoszt();
+  saveKoszt();
+  status('Kosztorys wyczyszczony.');
+}
+function hideZmiany(){
+  const z = document.getElementById('kosztZmiany');
+  z.hidden = true;
+  z.textContent = '';
+}
+
+// „➕ Dodaj do kosztorysu” w kategorii: kupowane wiersze wyniku trafiają do kosztorysu,
+// duplikaty łączą się przez sumowanie ilości, a zmiany trafiają do podsumowania.
+function addResultToKoszt(cat){
+  const out = cat.lastOut || { rows: [] };
+  const rows = out.rows.map(function(r){ return KOSZ.itemFromRow(cat.name, r); }).filter(Boolean);
+  if (!rows.length){ status('Brak pozycji do dodania — uzupełnij wymiary w kalkulatorze.'); return; }
+  const res = KOSZ.addItems(kosztItems, rows);
+  kosztItems = res.items;
+  renderKoszt();
+  saveKoszt();
+  let txt = 'Dodano ' + res.added + ' ' + pl(res.added, 'pozycję', 'pozycje', 'pozycji') + '.';
+  if (res.merged.length){
+    txt += ' Połączono duplikaty (zsumowano ilości): ' +
+      res.merged.map(function(m){ return '„' + m.label + '” (+' + m.added + ')'; }).join(', ') + '.';
+  }
+  const z = document.getElementById('kosztZmiany');
+  z.textContent = txt;
+  z.hidden = false;
+  status('Dodano do kosztorysu ✓');
+}
+
+// --- eksport: schowek / Web Share API / wydruk / PDF ---
 function nowStr(){
   const d = new Date();
   const p2 = function(x){ return (x < 10 ? '0' : '') + x; };
   return p2(d.getDate()) + '.' + p2(d.getMonth() + 1) + '.' + d.getFullYear() + ', ' + p2(d.getHours()) + ':' + p2(d.getMinutes());
 }
-function rowText(r){ return r.b ? (r.t + ': ' + r.x + ' → ' + r.b) : (r.t + ': ' + r.x); }
-
-function saveResult(cat){
-  const out = cat.lastOut || { rows: [] };
-  if (!out.rows.length) return;
-  const entry = { d: nowStr(), c: cat.name, t: out.rows.map(rowText).join(' · ') };
-  const arr = loadHist();
-  arr.unshift(entry); // najnowsze na górze
-  saveHist(arr);
-  renderHist();
-  status('Zapisano wynik ✓');
+function exportTextNow(){
+  return KOSZ.exportText(kosztName(), kosztItems, nowStr());
 }
-
-function renderHist(){
-  const list = document.getElementById('histList');
-  const arr = loadHist();
-  list.innerHTML = '';
-  if (!arr.length){
-    list.appendChild(el('li', 'empty', 'Brak zapisanych wyników. Uzupełnij kalkulator i kliknij „Zapisz wynik”.'));
-    return;
-  }
-  arr.forEach(function(e, i){
-    const li = el('li');
-    const box = el('div', 'htxt');
-    const head = el('div', 'hhead');
-    head.appendChild(el('b', null, e.c));
-    head.appendChild(el('span', 'hdate', e.d));
-    box.appendChild(head);
-    box.appendChild(el('p', null, e.t));
-    const del = el('button', 'del', '✕');
-    del.type = 'button';
-    del.setAttribute('aria-label', 'Usuń wpis');
-    del.addEventListener('click', function(){
-      const a = loadHist();
-      a.splice(i, 1);
-      saveHist(a);
-      renderHist();
-      status('Usunięto wpis.');
-    });
-    li.appendChild(box);
-    li.appendChild(del);
-    list.appendChild(li);
-  });
-}
-
-/* ================================================================
-   KOPIOWANIE LISTY ZAKUPÓW DO SCHOWKA
-   ================================================================ */
 function copyList(){
-  const arr = loadHist();
-  if (!arr.length){ status('Historia jest pusta — najpierw zapisz wynik.'); return; }
-  let txt = 'LISTA ZAKUPÓW — Kalkulator Budowlańca\n\n';
-  arr.forEach(function(e){
-    txt += '[' + e.d + '] ' + e.c + '\n';
-    e.t.split(' · ').forEach(function(line){ txt += '• ' + line + '\n'; });
-    txt += '\n';
-  });
-  txt += 'Wyniki orientacyjne — sprawdź zużycie na opakowaniu producenta.';
+  if (!kosztItems.length){ status('Kosztorys jest pusty — najpierw dodaj pozycje.'); return; }
+  const txt = exportTextNow();
   // schowek: nowe API + fallback na starsze przeglądarki i plik otwierany lokalnie
   try {
     if (navigator.clipboard && navigator.clipboard.writeText){
@@ -1009,6 +1390,28 @@ function copyList(){
       );
     } else fallbackCopy(txt);
   } catch(e){ fallbackCopy(txt); }
+}
+function shareList(){
+  if (!kosztItems.length){ status('Kosztorys jest pusty — najpierw dodaj pozycje.'); return; }
+  const txt = exportTextNow();
+  // Web Share API gdy dostępne; w przeciwnym razie (lub po anulowaniu) kopiowanie
+  if (navigator.share){
+    navigator.share({ title: 'Lista zakupów — ' + (kosztName() || 'Kalkulator Budowlańca'), text: txt })
+      .then(function(){ status('Udostępniono ✓'); })
+      .catch(function(err){
+        if (err && err.name === 'AbortError') status('Anulowano udostępnianie.');
+        else copyList();
+      });
+  } else copyList();
+}
+function fillPrintHead(){
+  document.querySelector('#kosztorysSec .ph-title').textContent = 'Kalkulator Budowlańca — ' + (kosztName() || 'kosztorys bez nazwy');
+  document.querySelector('#kosztorysSec .ph-date').textContent = 'Wygenerowano: ' + nowStr();
+}
+function printList(){
+  if (!kosztItems.length){ status('Kosztorys jest pusty — najpierw dodaj pozycje.'); return; }
+  fillPrintHead();
+  window.print();
 }
 function fallbackCopy(txt){
   const ta = document.createElement('textarea');
@@ -1021,7 +1424,7 @@ function fallbackCopy(txt){
   let ok = false;
   try { ok = document.execCommand('copy'); } catch(e){}
   document.body.removeChild(ta);
-  status(ok ? 'Skopiowano listę zakupów ✓' : 'Nie udało się skopiować — zaznacz tekst w historii ręcznie.');
+  status(ok ? 'Skopiowano listę zakupów ✓' : 'Nie udało się skopiować — zaznacz tekst w kosztorysie ręcznie.');
 }
 
 /* ================================================================
@@ -1041,15 +1444,26 @@ function status(msg){
    ================================================================ */
 function init(){
   buildApp();
+  // przyciski kosztorysu
   document.getElementById('btnCopy').addEventListener('click', copyList);
-  document.getElementById('btnClear').addEventListener('click', function(){
-    if (confirm('Wyczyścić całą historię obliczeń?')){
-      saveHist([]);
-      renderHist();
-      status('Historia wyczyszczona.');
-    }
-  });
-  renderHist();
+  document.getElementById('btnShare').addEventListener('click', shareList);
+  document.getElementById('btnPrint').addEventListener('click', printList);
+  document.getElementById('btnClear').addEventListener('click', kosztClear);
+  document.getElementById('btnProjSave').addEventListener('click', projectSave);
+  document.getElementById('btnProjLoad').addEventListener('click', projectLoad);
+  document.getElementById('btnProjDup').addEventListener('click', projectDuplicate);
+  document.getElementById('btnProjDel').addEventListener('click', projectDelete);
+  // edycja pozycji (delegowanie zdarzeń na całą sekcję) i autozapis nazwy projektu
+  const kSec = document.getElementById('kosztorysSec');
+  kSec.addEventListener('input', onKosztInput);
+  kSec.addEventListener('change', onKosztChange);
+  kSec.addEventListener('click', onKosztClick);
+  document.getElementById('projName').addEventListener('input', saveKoszt);
+  // nagłówek wydruku także przy Ctrl+P (nie tylko przez przycisk)
+  window.addEventListener('beforeprint', fillPrintHead);
+  loadKoszt();
+  refreshProjSelect();
+  renderKoszt();
   let start = 0;
   try {
     const saved = parseInt(localStorage.getItem('kb_tab'), 10);
@@ -1061,7 +1475,7 @@ function init(){
 
 // Eksport funkcji do testów (Node.js) — w przeglądarce bez znaczenia.
 try {
-  (typeof globalThis !== 'undefined' ? globalThis : window).KB = { CATS: CATS, num: num, f: f, up: up, pl: pl, ceilS: ceilS, upS: upS };
+  (typeof globalThis !== 'undefined' ? globalThis : window).KB = { CATS: CATS, num: num, f: f, up: up, pl: pl, ceilS: ceilS, upS: upS, KOSZ: KOSZ };
 } catch(e){}
 
 if (typeof document !== 'undefined' && document.getElementById){
